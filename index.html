@@ -1,0 +1,189 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Our Family | International Portfolio</title>
+
+    <link rel="stylesheet" href="style1.css">
+</head>
+
+<body>
+
+<header>
+    <div class="logo">OUR FAMILY<span>.</span></div>
+
+    <nav id="navbar">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#family">Family</a>
+        <a href="#values">Values</a>
+        <a href="#register">Register</a>
+    </nav>
+
+    <button class="menu" id="menuBtn">☰</button>
+</header>
+
+<section class="hero" id="home">
+
+    <div class="hero-content">
+        <p class="subtitle">WELCOME TO OUR FAMILY WORLD</p>
+
+        <h1>
+            Together We Are
+            <span>One Family</span>
+        </h1>
+
+        <p>
+            A beautiful family connected by love,
+            unity, respect and unforgettable memories.
+        </p>
+
+        <a href="#family" class="btn">Explore Our Family</a>
+    </div>
+
+    <div class="hero-image">
+        <img src="family.jpg" alt="family">
+    </div>
+
+</section>
+
+<section class="about" id="about">
+
+    <h2>About Our Family</h2>
+
+    <p>
+        Our family is built on love, unity, respect and
+        understanding. We believe that family is the
+        foundation of happiness and success.
+    </p>
+
+</section>
+
+<section class="family" id="family">
+
+    <h2>Meet Our Family Members</h2>
+
+    <div class="family-container">
+
+        <div class="card">
+            <img src="father.jpg" alt="Father">
+            <h3>Father's Name</h3>
+            <p>Father</p>
+            <p>Nationality: Tanzanian</p>
+            <p>Status: Parent</p>
+        </div>
+
+        <div class="card">
+            <img src="mother.jpg" alt="Mother">
+            <h3>Mother's Name</h3>
+            <p>Mother</p>
+            <p>Nationality: Tanzanian</p>
+            <p>Status: Parent</p>
+        </div>
+
+        <div class="card">
+            <img src="brother.jpg" alt="Brother">
+            <h3>Brother's Name</h3>
+            <p>Brother</p>
+            <p>Nationality: Tanzanian</p>
+            <p>Status: Child</p>
+        </div>
+
+        <div class="card">
+            <img src="sister.jpg" alt="Sister">
+            <h3>Sister's Name</h3>
+            <p>Sister</p>
+            <p>Nationality: Tanzanian</p>
+            <p>Status: Child</p>
+        </div>
+
+    </div>
+
+</section>
+
+<section class="values" id="values">
+
+    <h2>Our Family Values</h2>
+
+    <div class="value-container">
+
+        <div class="value-card">
+            <h3>❤️ Love</h3>
+            <p>We love and care for one another.</p>
+        </div>
+
+        <div class="value-card">
+            <h3>🤝 Unity</h3>
+            <p>We stand together as one family.</p>
+        </div>
+
+        <div class="value-card">
+            <h3>🙏 Respect</h3>
+            <p>We respect every family member.</p>
+        </div>
+
+        <div class="value-card">
+            <h3>🌍 Culture</h3>
+            <p>We celebrate our identity and heritage.</p>
+        </div>
+
+    </div>
+
+</section>
+
+<section class="register" id="register">
+
+    <h2>Family Registration Form</h2>
+
+    <form id="familyForm">
+
+        <input type="text" id="name"
+        placeholder="Full Name" required>
+
+        <input type="number" id="age"
+        placeholder="Age" min="1" max="120" required>
+
+        <select id="gender" required>
+            <option value="">Select Gender</option>
+            <option>Male</option>
+            <option>Female</option>
+            <option>Prefer not to say</option>
+        </select>
+
+        <input type="text" id="relationship"
+        placeholder="Relationship" required>
+
+        <input type="text" id="nationality"
+        placeholder="Nationality">
+
+        <select id="status" required>
+            <option value="">Select Status</option>
+            <option>Child</option>
+            <option>Guardian</option>
+            <option>married</option>
+            <option>Marry</option>
+            <Option>single</Option>
+            <option>Other</option>
+        </select>
+
+        <button type="submit">Register Member</button>
+
+    </form>
+
+    <div id="result"></div>
+
+</section>
+
+<footer>
+    <h3>OUR FAMILY.</h3>
+    <p>United By Love, Connected Forever.</p>
+    <p>© 2026 Our Family Portfolio</p>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
